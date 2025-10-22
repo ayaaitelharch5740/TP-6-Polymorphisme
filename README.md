@@ -8,7 +8,7 @@ Voici les résultats d’exécution :
 
 Forme :
 
-![Exécution 1](images/Ex1.PNG.)
+![Exécution 1](images/Ex1.PNG)
 
 Gestion :
 
